@@ -1,335 +1,1230 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بافتینه | فروشگاه آنلاین شال، بلوز، مانتو، دستکش و جوراب بافت دست‌باف</title>
-<meta name="description" content="بافتینه؛ فروشگاه آنلاین پوشاک بافت دست‌باف: شال و روسری بافت، انواع بلوز و پلیور بافت، مانتو بافت، دستکش، جوراب بافت، کیف و کفش بافت. خرید آسان و ارسال به سراسر ایران.">
-<meta name="keywords" content="بافتنی, شال بافت, بلوز بافت, مانتو بافت, دستکش بافت, جوراب بافت, کیف بافت, کفش بافت, پوشاک دستباف">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fa_IR">
-<meta property="og:title" content="بافتینه | فروشگاه پوشاک بافت دست‌باف">
-<meta property="og:description" content="شال، بلوز، مانتو، دستکش، جوراب، کیف و کفش بافت؛ همه با دست و با عشق.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
-<style>
-:root{--cream:#fbf6ee;--sand:#f2e6d4;--cocoa:#4a2e22;--cocoa-2:#6a4331;--terra:#c25b34;--terra-2:#a44624;--mustard:#d9a441;--sage:#7c8b6b;--ink:#2e211a;--muted:#7d6b5f;--line:#eadcc9;--radius:20px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:var(--cream);line-height:1.9;font-size:15px}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:11px 24px;font-weight:700;font-size:14px;border:1px solid transparent;cursor:pointer;transition:.2s}
-.btn-terra{background:var(--terra);color:#fff;box-shadow:0 10px 22px rgba(194,91,52,.3)}
-.btn-terra:hover{background:var(--terra-2)}
-.btn-ghost{border-color:var(--cocoa);color:var(--cocoa);background:transparent}
-.btn-ghost:hover{background:var(--cocoa);color:#fff}
-/* top */
-.topbar{background:var(--cocoa);color:#f3e5d5;font-size:12.5px}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:10px}
-.topbar a{color:#fff;font-weight:700}
-header{position:sticky;top:0;z-index:60;background:rgba(251,246,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.head{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:var(--cocoa);white-space:nowrap}
-.logo .mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--terra),var(--mustard));display:grid;place-items:center;color:#fff;box-shadow:0 8px 18px rgba(194,91,52,.3)}
-.logo .mark svg{width:26px;height:26px}
-.logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);line-height:1}
-nav.menu{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-nav.menu a{font-size:13.5px;font-weight:600;color:var(--cocoa);padding:8px 14px;border-radius:999px;transition:.2s}
-nav.menu a:hover{background:var(--sand)}
-nav.menu a.cta{background:var(--terra);color:#fff;padding:9px 18px;box-shadow:0 8px 18px rgba(194,91,52,.25)}
-/* hero */
-.head .call{display:none}
-.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#fdf9f2 0%,#f6ead9 55%,#f3e1cb 100%);border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:54px 18px 58px}
-.hero .kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--terra);font-weight:700;font-size:12.5px;border-radius:999px;padding:5px 14px}
-.hero .kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--terra)}
-.hero h1{margin:16px 0 12px;font-size:38px;line-height:1.55;font-weight:800;color:var(--cocoa)}
-.hero h1 em{font-style:normal;color:var(--terra)}
-.hero p{margin:0 0 24px;color:var(--muted);font-size:15.5px;max-width:520px}
-.hero .actions{display:flex;gap:10px;flex-wrap:wrap}
-.hero .stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
-.hero .stats b{display:block;font-size:22px;color:var(--cocoa)}
-.hero .stats span{font-size:12.5px;color:var(--muted)}
-.hero-art{position:relative}
-.hero-art .frame{border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px -30px rgba(74,46,34,.45);background:var(--sand);aspect-ratio:4/3}
-.hero-art .frame img{width:100%;height:100%;object-fit:cover}
-.hero-art .badge{position:absolute;bottom:18px;right:16px;background:#fff;border-radius:16px;padding:10px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 16px 34px -18px rgba(74,46,34,.45);font-size:12.5px;font-weight:700;color:var(--cocoa)}
-.hero-art .badge span{width:34px;height:34px;border-radius:10px;background:var(--sage);display:grid;place-items:center;color:#fff}
-.hero-art .badge svg{width:18px;height:18px}
-/* sections */
-section{padding:56px 0}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px;flex-wrap:wrap}
-.sec-head h2{margin:0;font-size:25px;color:var(--cocoa);font-weight:800}
-.sec-head h2::before{content:"";display:inline-block;width:8px;height:22px;border-radius:4px;background:var(--terra);margin-inline-end:10px;vertical-align:-3px}
-.sec-head p{margin:0;color:var(--muted);font-size:13.5px}
-/* categories */
-.cats{background:var(--cream)}
-.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cat{position:relative;border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);transition:.25s;display:flex;flex-direction:column}
-.cat:hover{transform:translateY(-4px);box-shadow:0 24px 44px -26px rgba(74,46,34,.45);border-color:#e3cdb2}
-.cat .ph{aspect-ratio:4/3;background:var(--sand);overflow:hidden}
-.cat .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
-.cat:hover .ph img{transform:scale(1.06)}
-.cat .body{padding:14px 16px 16px}
-.cat b{display:block;font-size:15px;color:var(--cocoa);font-weight:700}
-.cat span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
-.cat .arrow{margin-top:8px;font-size:12.5px;color:var(--terra);font-weight:700}
-/* products */
-.products{background:var(--sand)}
-.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.prod{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:.25s}
-.prod:hover{box-shadow:0 22px 40px -26px rgba(74,46,34,.45);transform:translateY(-3px)}
-.prod .ph{aspect-ratio:1/1;background:var(--cream);overflow:hidden}
-.prod .ph img{width:100%;height:100%;object-fit:cover}
-.prod .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.prod .lbl{font-size:11.5px;color:var(--terra);font-weight:700}
-.prod h3{margin:0;font-size:14px;line-height:1.8;color:var(--ink);font-weight:700}
-.prod .price{margin-top:auto;font-size:15px;font-weight:800;color:var(--cocoa)}
-.prod .price small{font-size:11.5px;font-weight:500;color:var(--muted)}
-.prod .btn{width:100%;padding:9px 12px;font-size:13px;margin-top:8px}
-/* why */
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.why{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px}
-.why .ic{width:48px;height:48px;border-radius:14px;background:var(--sand);color:var(--terra);display:grid;place-items:center;margin-bottom:12px}
-.why .ic svg{width:24px;height:24px}
-.why b{display:block;color:var(--cocoa);font-size:15px;margin-bottom:6px}
-.why p{margin:0;font-size:13px;color:var(--muted)}
-/* banner strip */
-.strip{background:var(--cocoa);color:#f3e5d5;padding:26px 0}
-.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.strip b{font-size:19px;color:#fff}
-.strip p{margin:4px 0 0;font-size:13px;color:#d9c3ae}
-.strip .btn-terra{background:var(--mustard);color:var(--cocoa)}
-.strip .btn-terra:hover{background:#c89332}
-/* contact */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
-.box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
-.box h3{margin:0 0 8px;color:var(--cocoa);font-size:19px}
-.box p{margin:0 0 18px;color:var(--muted);font-size:13.5px}
-.c-list{display:grid;gap:12px}
-.c-list a{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-weight:700;color:var(--cocoa)}
-.c-list a:hover{border-color:var(--terra)}
-.c-list .ic{width:40px;height:40px;border-radius:12px;background:var(--sand);display:grid;place-items:center;color:var(--terra);flex:none}
-.c-list .ic svg{width:20px;height:20px}
-.c-list small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
-.side{background:linear-gradient(150deg,var(--cocoa),#33201a);border-radius:var(--radius);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:14px}
-.side b{font-size:20px}
-.side p{margin:0;color:#e0cdbb;font-size:13.5px}
-.side .btn{align-self:flex-start}
-/* footer */
-footer{background:#2f1d16;color:#cbb5a2;padding:40px 0 0;font-size:13px}
-.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:28px;padding-bottom:26px}
-.f-brand b{display:block;color:#fff;font-size:18px;margin-bottom:8px}
-.f-col p{margin:0;line-height:2;color:#b79f8c;font-size:12.5px}
-.f-col h4{margin:0 0 14px;color:#fff;font-size:14.5px;position:relative;padding-bottom:8px}
-.f-col h4::after{content:"";position:absolute;bottom:0;right:0;width:28px;height:3px;border-radius:2px;background:var(--terra)}
-.f-col a{display:block;color:#d8c4b2;font-size:12.5px;margin-bottom:8px}
-.f-col a:hover{color:#fff}
-.f-bottom{border-top:1px solid rgba(255,255,255,.12);padding:15px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#a48c79}
-.f-bottom a{color:#fff;font-weight:700}
-/* mobile nav strip */
-.chips{display:none}
-@media(max-width:980px){
-  .hero .wrap{grid-template-columns:1fr;padding:34px 18px 40px}
-  .hero-art{order:-1}
-  .hero h1{font-size:29px}
-  .cat-grid,.prod-grid{grid-template-columns:repeat(2,1fr)}
-  .why-grid{grid-template-columns:repeat(2,1fr)}
-  .contact-grid{grid-template-columns:1fr}
-  .f-grid{grid-template-columns:1fr 1fr}
-  nav.menu{display:none}
-}
-@media(max-width:640px){
-  .topbar{display:none}
-  header{position:static;box-shadow:0 6px 18px -12px rgba(74,46,34,.35)}
-  .head{height:auto;padding:12px 0 10px;flex-wrap:wrap;gap:10px}
-  .logo{font-size:18px}
-  .logo .mark{width:40px;height:40px;border-radius:12px}
-  .head .call{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--terra);color:#fff;border-radius:999px;height:40px;padding:0 14px;font-size:13px;font-weight:700}
-  .head .call svg{width:15px;height:15px}
-  .chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px 12px;scrollbar-width:none}
-  .chips::-webkit-scrollbar{display:none}
-  .chips a{flex:none;background:var(--sand);color:var(--cocoa);font-size:12.5px;font-weight:600;border-radius:999px;padding:7px 14px}
-  .hero h1{font-size:24px}
-  .hero .stats{gap:18px}
-  .cat-grid,.prod-grid,.why-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-  .cat .body{padding:12px 12px 14px}
-  .cat b{font-size:13.5px}
-  .prod h3{font-size:12.5px}
-  .prod .price{font-size:13px}
-  .f-grid{grid-template-columns:1fr;gap:20px}
-  section{padding:40px 0}
-  .sec-head h2{font-size:20px}
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بافتینه | فروشگاه آنلاین پوشاک بافت دست‌باف؛ شال، پلیور، مانتو، جوراب و پاپوش</title>
+  <meta name="description" content="بافتینه؛ فروشگاه آنلاین پوشاک بافت و دست‌باف با نخ پشمی و آکریلیک مرغوب: شال و روسری بافت، پلیور و بلوز، مانتو کاردیگان، دستکش، جوراب، کیف و پاپوش بافت. سفارش اختصاصی با سایز شما، ارسال به سراسر ایران و ضمانت کیفیت.">
+  <meta name="keywords" content="بافتینه, پوشاک بافت, شال بافت, پلیور بافت, مانتو بافت, جوراب بافت, دستکش بافت, پاپوش بافت, کیف بافت, لباس دست‌باف, خرید شال پشمی">
+  <meta name="author" content="بافتینه">
+  <meta name="theme-color" content="#4a2e22">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://digibenis.github.io/bafteene/">
 
-.ph.art{display:grid;place-items:center;position:relative}
-.ph.art::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.10) 0 7px,transparent 7px 14px)}
-.ph.art::after{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(-45deg,rgba(0,0,0,.06) 0 7px,transparent 7px 14px)}
-.ph.art svg{width:40%;height:auto;position:relative;z-index:1;stroke:#fff;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.96;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}
-.art.c1{background:linear-gradient(140deg,#c25b34,#a44624)}
-.art.c2{background:linear-gradient(140deg,#d9a441,#bd8527)}
-.art.c3{background:linear-gradient(140deg,#6a4331,#4a2e22)}
-.art.c4{background:linear-gradient(140deg,#7c8b6b,#5f6e50)}
-.art.c5{background:linear-gradient(140deg,#9a6b4f,#7d5038)}
-.art.c6{background:linear-gradient(140deg,#b8664a,#96482f)}
-.art.c7{background:linear-gradient(140deg,#8b6f5a,#6a5140)}
-.art.c8{background:linear-gradient(140deg,#3c4d5e,#26323f)}
-.prod .ph.art svg{width:38%}
-</style>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="بافتینه">
+  <meta property="og:title" content="بافتینه | فروشگاه آنلاین پوشاک بافت دست‌باف">
+  <meta property="og:description" content="شال، پلیور، مانتو، دستکش، جوراب، کیف و پاپوش بافت؛ همه با نخ مرغوب و دستِ هنرمند. سفارش اختصاصی با سایز شما و ارسال به سراسر ایران.">
+  <meta property="og:url" content="https://digibenis.github.io/bafteene/">
+  <meta property="og:image" content="https://digibenis.github.io/bafteene/assets/og.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="پلیورها و شال‌های بافت دست‌باف بافتینه در رنگ‌های کرم، آجری و خردلی کنار کلافه‌های نخ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="بافتینه | فروشگاه آنلاین پوشاک بافت دست‌باف">
+  <meta name="twitter:description" content="پوشاک بافت دست‌باف با نخ مرغوب؛ سفارش اختصاصی با سایز شما و ارسال به سراسر ایران.">
+  <meta name="twitter:image" content="https://digibenis.github.io/bafteene/assets/og.webp">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- داده‌های ساختاریافته: فروشگاه -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "@id": "https://digibenis.github.io/bafteene/#store",
+    "name": "بافتینه",
+    "alternateName": "Bafteene",
+    "description": "فروشگاه آنلاین پوشاک بافت و دست‌باف؛ شال و روسری، پلیور و بلوز، مانتو کاردیگان، دستکش، جوراب، کیف و پاپوش بافت با نخ پشمی و آکریلیک مرغوب و امکان سفارش اختصاصی.",
+    "url": "https://digibenis.github.io/bafteene/",
+    "image": "https://digibenis.github.io/bafteene/assets/og.webp",
+    "logo": "https://digibenis.github.io/bafteene/assets/favicon.svg",
+    "telephone": "+989192477435",
+    "email": "Digibenis@gmail.com",
+    "priceRange": "۱۵۰٬۰۰۰ تا ۲٬۵۰۰٬۰۰۰ تومان",
+    "currenciesAccepted": "IRT",
+    "paymentAccepted": "پرداخت آنلاین، کارت به کارت، پرداخت در محل",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "ایران",
+      "addressCountry": "IR"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "ایران"
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+989192477435",
+        "contactType": "فروش و پشتیبانی",
+        "availableLanguage": "fa",
+        "contactOption": "TollFree"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+989105929795",
+        "contactType": "مشاوره سفارش اختصاصی",
+        "availableLanguage": "fa"
+      }
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "شال و روسری بافت پشمی" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "پلیور و بلوز بافت" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "مانتو کاردیگان بافت" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "جوراب و دستکش بافت" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "کیف و پاپوش بافت" } }
+    ]
+  }
+  </script>
+
+  <!-- داده‌های ساختاریافته: محصولات پرفروش -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "پرفروش‌ترین محصولات بافتینه",
+    "itemListElement": [
+      {
+        "@type": "ListItem", "position": 1,
+        "item": {
+          "@type": "Product",
+          "name": "شال و روسری بافت پشمی ساده",
+          "image": "https://digibenis.github.io/bafteene/assets/p-shawl.webp",
+          "description": "شال و روسری بافت با نخ پشمی نرم و رنگ‌ثابت؛ سبک، گرم و مناسب روزهای سرد، در رنگ‌های کرم، شکلاتی و زیتونی.",
+          "brand": { "@type": "Brand", "name": "بافتینه" },
+          "offers": { "@type": "Offer", "price": "480000", "priceCurrency": "IRT", "availability": "https://schema.org/InStock", "url": "https://digibenis.github.io/bafteene/#products" }
+        }
+      },
+      {
+        "@type": "ListItem", "position": 2,
+        "item": {
+          "@type": "Product",
+          "name": "پلیور بافت یقه‌گرد",
+          "image": "https://digibenis.github.io/bafteene/assets/p-sweater.webp",
+          "description": "پلیور بافت یقه‌گرد با بافت متوسط و نخ ضدخارش؛ خوش‌ایستا، خنک‌کننده در حد تعریق طبیعی و مناسب استفاده روزمره و محل کار.",
+          "brand": { "@type": "Brand", "name": "بافتینه" },
+          "offers": { "@type": "Offer", "price": "950000", "priceCurrency": "IRT", "availability": "https://schema.org/InStock", "url": "https://digibenis.github.io/bafteene/#products" }
+        }
+      },
+      {
+        "@type": "ListItem", "position": 3,
+        "item": {
+          "@type": "Product",
+          "name": "مانتو کاردیگان بافت بلند",
+          "image": "https://digibenis.github.io/bafteene/assets/p-manto.webp",
+          "description": "مانتو کاردیگان بافت بلند با بافت درشت و دکمه‌های چوبی؛ گرم، شیک و قابل پوشیدن روی مانتو، شلوار و دامن.",
+          "brand": { "@type": "Brand", "name": "بافتینه" },
+          "offers": { "@type": "Offer", "price": "1850000", "priceCurrency": "IRT", "availability": "https://schema.org/InStock", "url": "https://digibenis.github.io/bafteene/#products" }
+        }
+      },
+      {
+        "@type": "ListItem", "position": 4,
+        "item": {
+          "@type": "Product",
+          "name": "دستکش بافت دورنگ",
+          "image": "https://digibenis.github.io/bafteene/assets/p-gloves.webp",
+          "description": "دستکش بافت دورنگ با طرح سنتی و آستر نرم؛ گرم نگه‌دارنده انگشتان در سردترین روزها و هدیه‌ای دلچسب برای زمستان.",
+          "brand": { "@type": "Brand", "name": "بافتینه" },
+          "offers": { "@type": "Offer", "price": "220000", "priceCurrency": "IRT", "availability": "https://schema.org/InStock", "url": "https://digibenis.github.io/bafteene/#products" }
+        }
+      },
+      {
+        "@type": "ListItem", "position": 5,
+        "item": {
+          "@type": "Product",
+          "name": "جوراب بافت کلفت پشمی",
+          "image": "https://digibenis.github.io/bafteene/assets/p-socks.webp",
+          "description": "جوراب بافت کلفت با کشسانی مناسب و پاشنه و پنجه تقویت‌شده؛ گرم، نفس‌گیر و بادوام برای استفاده روزانه و سفر.",
+          "brand": { "@type": "Brand", "name": "بافتینه" },
+          "offers": { "@type": "Offer", "price": "150000", "priceCurrency": "IRT", "availability": "https://schema.org/InStock", "url": "https://digibenis.github.io/bafteene/#products" }
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- داده‌های ساختاریافته: پرسش‌های متداول -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ارسال سفارش چقدر طول می‌کشد و هزینه‌اش چقدر است؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "سفارش‌های موجود در انبار معمولاً بین ۲ تا ۴ روز کاری به دست شما می‌رسد. سفارش‌های اختصاصی بسته به مدل و سایز، ۳ تا ۷ روز کاری زمان بافت دارند. ارسال به سراسر ایران انجام می‌شود و سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ارسال رایگان دارند." }
+      },
+      {
+        "@type": "Question",
+        "name": "اگر مدل، رنگ یا سایزی که می‌خواهم در سایت نباشد چطور سفارش بدهم؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "عکس یا توضیح مدل موردنظرتان را در واتساپ شماره ۰۹۱۹۲۴۷۷۴۳۵ بفرستید. رنگ، سایز و نوع نخ را با هم انتخاب می‌کنیم و زمان دقیق بافت و قیمت را قبل از شروع کار اعلام می‌کنیم." }
+      },
+      {
+        "@type": "Question",
+        "name": "چطور سایز مناسب خودم را انتخاب کنم؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "در بخش راهنمای سایزبندی جدول دور سینه و قد لباس را ببینید. اگر بین دو سایز هستید، برای لباس‌های بافت سایز بزرگ‌تر را انتخاب کنید. می‌توانید دور سینه، دور بازو و قد دلخواه را برای ما بفرستید تا لباس دقیقاً با اندازه شما بافته شود." }
+      },
+      {
+        "@type": "Question",
+        "name": "نخ محصولات بافتینه چه جنسی است و پوست را اذیت می‌کند؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "از نخ پشمی مرینو، پشم و آکریلیک مرغوب و رنگ‌ثابت استفاده می‌کنیم. همه نخ‌ها قبل از بافت شسته و نرم می‌شوند تا خارش ندهند و حساسیت ایجاد نکنند. اگر پوست حساسی دارید، هنگام سفارش بگویید تا مدل نرم‌تری مثل پشم مرینو یا آکریلیک ضدخارش برایتان ببافیم." }
+      },
+      {
+        "@type": "Question",
+        "name": "لباس‌های بافت را چطور بشوییم که کش نیایند؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "با آب سرد یا حداکثر ۳۰ درجه و شامپوی لباس بافت یا مایع ملایم، با دست و به‌آرامی بشویید. آن را نچلانید و آب اضافه را با فشار ملایم بگیرید. لباس را روی حوله سفید پهن و لوله کنید تا آبش گرفته شود، سپس در سایه و روی سطح صاف و دراز بکشید تا خشک شود؛ آویز کردن لباس خیس باعث کش‌آمدن آن می‌شود." }
+      },
+      {
+        "@type": "Question",
+        "name": "ضمانت کیفیت و تعویض چگونه است؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "تمام محصولات بافتینه با ضمانت کیفیت بافت، دوخت نخ و رنگ‌ثابت عرضه می‌شوند. اگر در ۷ روز اول ایراد بافت یا دوخت داشتید، با ارسال عکس مشکل را بررسی می‌کنیم و در صورت تایید، تعویض یا اصلاح رایگان انجام می‌شود. لباس‌های اختصاصی هم تا زمان رضایت کامل شما اصلاح می‌شوند." }
+      },
+      {
+        "@type": "Question",
+        "name": "امکان پرداخت در محل یا کارت به کارت وجود دارد؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "بله. برای شهرهایی که پیک یا پست پیشتاز دارند امکان پرداخت در محل فراهم است. برای سایر شهرها هزینه به کارت فروشگاه واریز می‌شود و رسید آن برایتان ارسال می‌گردد. برای سفارش‌های اختصاصی، پرداخت بیعانه و تسویه در زمان ارسال انجام می‌شود." }
+      },
+      {
+        "@type": "Question",
+        "name": "آیا بسته‌بندی هدیه برای سفارش‌ها دارید؟",
+        "acceptedAnswer": { "@type": "Answer", "text": "بله. سفارش‌های بافتینه در کاغذ کرفت و جعبه مقوایی تمیز بسته‌بندی می‌شوند و اگر بخواهید، همان لحظه سفارش یادداشت هدیه هم داخل بسته می‌گذاریم. برای سفارش‌های هدیه، نام گیرنده و آدرس او را بفرستید تا مستقیم برایش ارسال کنیم." }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span>پوشاک بافت دست‌باف | ارسال به سراسر ایران</span><a href="tel:09192477435" dir="ltr">0919 247 7435</a></div></div>
 
-<header>
-  <div class="wrap head">
-    <a class="logo" href="#">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 4c2 3 2 6 0 9s-2 6 0 7M12 4c2 3 2 6 0 9s-2 6 0 7M19 4c2 3 2 6 0 9s-2 6 0 7"/></svg></span>
-      <span>بافتینه<small>پوشاک بافت دست‌باف</small></span>
-    </a>
-    <nav class="menu">
-      <a href="#cats">دسته‌بندی‌ها</a>
-      <a href="#products">محصولات</a>
-      <a href="#why">چرا بافتینه</a>
-      <a href="#contact">تماس</a>
-      <a class="cta" href="#contact">ثبت سفارش</a>
-    </nav>
-    <a class="call" href="tel:09192477435"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg><span dir="ltr">0919 247 7435</span></a>
+<!-- آیکون‌های SVG درون‌خطی -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a7 7 0 0 1 14 0c0 5.6-7 10-7 10z"/><circle cx="12" cy="11" r="2.6"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.5-4.4a8.4 8.4 0 1 1 15.5-4.5Z"/><path d="M8.9 7.9c.3-.1.6 0 .8.3l1 1.8c.1.3.1.6-.1.8l-.6.7c.5 1.1 1.4 2 2.5 2.5l.7-.6c.2-.2.5-.3.8-.1l1.8 1c.3.2.4.5.3.8-.3.9-1.2 1.4-2.1 1.3-3.6-.4-6.4-3.2-6.8-6.8-.1-.9.4-1.7 1.3-2Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="m21 4-3 16-6-4.5L9 18.5V13l9.5-8.5L7 11.8 3 10.3Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.3l2.2 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.4 4.4 0 0 1 12 7.2 4.4 4.4 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6h11.5v10H2.5zM14 9.5h3.6l2.9 3.2V16H14z"/><circle cx="7" cy="18" r="1.7"/><circle cx="17.5" cy="18" r="1.7"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 3 8 7 9.5 4-1.5 7-5.2 7-9.5V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3.5 15.5 15.5 3.5l5 5-12 12z"/><path d="m7 12 1.8 1.8M10 9l1.8 1.8M13 6l1.8 1.8"/></symbol>
+  <symbol id="i-yarn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M5 8.5c4 1 9 3 12 8M4 13c4-2 9-3 14-1M10 3.8c2.5 3.5 4 7.5 3.5 16"/><path d="m17 19 4 2.5"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.6 20 18M8.2 16.4 20 6"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z"/><path d="M19 15.5c.3 1.7.8 2.2 2.5 2.5-1.7.3-2.2.8-2.5 2.5-.3-1.7-.8-2.2-2.5-2.5 1.7-.3 2.2-.8 2.5-2.5Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8c-1.5-3.5-5.5-3.5-5.5-1S9 8 12 8Zm0 0c1.5-3.5 5.5-3.5 5.5-1S15 8 12 8Z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-2.8 5 2.8-1.5-7"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 1 9-4 15-11 15-1 0-2 0-3-1ZM5 19c3-5 7-8 11-10"/></symbol>
+</svg>
+
+<!-- نوار بالا -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p class="topbar__note"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-truck"></use></svg>ارسال به سراسر ایران | سفارش بالای ۱٬۵۰۰٬۰۰۰ تومان رایگان</p>
+    <div class="topbar__links">
+      <a href="tel:09105929795" dir="ltr"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-phone"></use></svg>۰۹۱۰ ۵۹۲ ۹۷۹۵</a>
+      <a href="tel:09192477435" dir="ltr"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-whatsapp"></use></svg>۰۹۱۹ ۲۴۷ ۷۴۳۵</a>
+      <a href="mailto:Digibenis@gmail.com"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-mail"></use></svg><span dir="ltr">Digibenis@gmail.com</span></a>
+    </div>
   </div>
-  <div class="chips">
-    <a href="#products">شال بافت</a><a href="#products">بلوز بافت</a><a href="#products">مانتو بافت</a><a href="#products">دستکش</a><a href="#products">جوراب بافت</a><a href="#products">کیف و کفش</a>
+</div>
+
+<!-- هدر -->
+<header class="header" id="siteHeader">
+  <div class="container header__inner">
+    <a class="logo" href="#home" aria-label="بافتینه – صفحه اصلی">
+      <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 4c2.2 3 2.2 6 0 8.8S2.8 18.8 5 21M12 4c2.2 3 2.2 6 0 8.8s-2.2 6 0 8.2M19 4c2.2 3 2.2 6 0 8.8s-2.2 6 0 8.2"/></svg></span>
+      <span class="logo__text">بافتینه<small>پوشاک بافت دست‌باف</small></span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="ناوبری اصلی">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link is-active" href="#home">خانه</a></li>
+        <li class="nav__item nav__item--has-sub">
+          <button type="button" class="nav__link nav__btn" id="catMenuBtn" aria-expanded="false" aria-controls="catMenu">دسته‌بندی‌ها<svg class="icon icon--xs" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+          <ul class="dropdown" id="catMenu">
+            <li><a href="#products" data-filter="shawl">شال و روسری بافت</a></li>
+            <li><a href="#products" data-filter="sweater">پلیور و بلوز بافت</a></li>
+            <li><a href="#products" data-filter="manto">مانتو و کاردیگان</a></li>
+            <li><a href="#products" data-filter="gloves">دستکش و گرم‌کن</a></li>
+            <li><a href="#products" data-filter="socks">جوراب بافت</a></li>
+            <li><a href="#products" data-filter="bag">کیف بافت</a></li>
+            <li><a href="#products" data-filter="shoes">کفش و پاپوش بافت</a></li>
+            <li><a href="#products" data-filter="custom">سفارش اختصاصی</a></li>
+          </ul>
+        </li>
+        <li class="nav__item"><a class="nav__link" href="#products">پرفروش‌ها</a></li>
+        <li class="nav__item"><a class="nav__link" href="#about">داستان ما</a></li>
+        <li class="nav__item"><a class="nav__link" href="#guide">راهنمای خرید</a></li>
+        <li class="nav__item"><a class="nav__link" href="#blog">مجله بافت</a></li>
+        <li class="nav__item"><a class="nav__link" href="#faq">سوالات متداول</a></li>
+        <li class="nav__item"><a class="nav__link" href="#contact">تماس با ما</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="icon-btn" id="searchToggle" aria-label="جست‌وجوی محصولات" aria-expanded="false" aria-controls="searchPanel">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button type="button" class="icon-btn icon-btn--cart" id="cartToggle" aria-label="سبد خرید">
+        <svg class="icon" aria-hidden="true"><use href="#i-cart"></use></svg>
+        <span class="cart-count" id="cartCount" hidden>۰</span>
+      </button>
+      <a class="btn btn--primary btn--sm header__cta" href="#contact">ثبت سفارش</a>
+      <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- پنل جست‌وجو -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-panel__form" id="searchForm" role="search">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <input type="search" id="searchInput" class="search-panel__input" placeholder="نام محصول یا دسته را بنویسید؛ مثلاً شال پشمی" aria-label="جست‌وجو در محصولات" autocomplete="off">
+        <button type="submit" class="btn btn--primary btn--sm">جست‌وجو</button>
+      </form>
+      <p class="search-panel__hint" id="searchHint">نتیجه در بخش «پرفروش‌ترین محصولات» نمایش داده می‌شود.</p>
+    </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="kicker">دست‌باف، با عشق و حوصله</span>
-      <h1>بافتی از <em>دست‌های هنرمند</em> برای روزهای سرد</h1>
-      <p>شال و روسری بافت، انواع بلوز و پلیور بافت، مانتو بافت، دستکش، جوراب بافت، کیف و کفش بافت؛ همه با نخ مناسب و حوصله، برای خودتان یا هدیه.</p>
-      <div class="actions">
-        <a class="btn btn-terra" href="#products">دیدن محصولات</a>
-        <a class="btn btn-ghost" href="#cats">دسته‌بندی‌ها</a>
+<!-- منوی کشویی موبایل -->
+<div class="overlay" id="menuOverlay" aria-hidden="true"></div>
+<aside class="mmenu" id="mobileNav" aria-label="منوی موبایل" aria-hidden="true">
+  <div class="mmenu__head">
+    <span class="logo__text">بافتینه<small>پوشاک بافت دست‌باف</small></span>
+    <button type="button" class="icon-btn" id="navClose" aria-label="بستن منو">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+  </div>
+  <nav class="mmenu__nav" aria-label="ناوبری موبایل">
+    <a href="#home">خانه</a>
+    <a href="#categories">دسته‌بندی‌ها</a>
+    <a href="#offer">پیشنهاد هفته</a>
+    <a href="#products">پرفروش‌ترین محصولات</a>
+    <a href="#about">داستان بافتینه</a>
+    <a href="#why">چرا بافتینه؟</a>
+    <a href="#guide">راهنمای خرید و سایزبندی</a>
+    <a href="#blog">مجله بافت</a>
+    <a href="#testimonials">نظر مشتریان</a>
+    <a href="#faq">سوالات متداول</a>
+    <a href="#contact">تماس و ثبت سفارش</a>
+  </nav>
+  <div class="mmenu__foot">
+    <a class="btn btn--primary" href="https://wa.me/989192477435?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%A7%D9%81%D8%AA%DB%8C%D9%86%D9%87%D8%8C%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D8%B3%D9%88%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B4%D8%AA%D9%85." target="_blank" rel="noopener">
+      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>مشاوره در واتساپ
+    </a>
+    <a class="mmenu__phone" href="tel:09192477435" dir="ltr">۰۹۱۹ ۲۴۷ ۷۴۳۵</a>
+    <a class="mmenu__phone" href="tel:09105929795" dir="ltr">۰۹۱۰ ۵۹۲ ۹۷۹۵</a>
+  </div>
+</aside>
+
+<!-- سبد خرید کشویی -->
+<div class="overlay" id="cartOverlay" aria-hidden="true"></div>
+<aside class="cart" id="cartDrawer" aria-label="سبد خرید" aria-hidden="true">
+  <div class="cart__head">
+    <h2 class="cart__title">سبد خرید <span id="cartTitleCount"></span></h2>
+    <button type="button" class="icon-btn" id="cartClose" aria-label="بستن سبد خرید">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+  </div>
+  <div class="cart__ship">
+    <p id="shipMsg">با خرید بالای ۱٬۵۰۰٬۰۰۰ تومان، ارسال رایگان می‌شود.</p>
+    <div class="cart__bar"><span id="shipBarFill"></span></div>
+  </div>
+  <div class="cart__body">
+    <div class="cart__empty" id="cartEmpty">
+      <span class="cart__empty-ic" aria-hidden="true"><svg class="icon"><use href="#i-cart"></use></svg></span>
+      <p>سبد خرید شما هنوز خالی است.</p>
+      <button type="button" class="btn btn--outline btn--sm" id="cartEmptyBtn">دیدن محصولات پرفروش</button>
+    </div>
+    <ul class="cart__items" id="cartItems"></ul>
+  </div>
+  <div class="cart__foot" id="cartFoot" hidden>
+    <div class="cart__total"><span>جمع کل:</span><strong id="cartTotal">۰ تومان</strong></div>
+    <p class="cart__note">این فروشگاه نمونه است؛ سفارش برای بررسی و هماهنگی نهایی به واتساپ بافتینه ارسال می‌شود.</p>
+    <p class="form-msg" id="cartMsg" role="status" aria-live="polite"></p>
+    <a class="btn btn--whatsapp" id="cartCheckout" href="#" target="_blank" rel="noopener">
+      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>ثبت سفارش در واتساپ
+    </a>
+    <button type="button" class="btn btn--ghost btn--sm" id="cartContinue">ادامه خرید</button>
+  </div>
+</aside>
+
+<main id="main">
+
+  <!-- هیرو -->
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="hero__decor hero__decor--1" aria-hidden="true"></div>
+    <div class="hero__decor hero__decor--2" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-yarn"></use></svg>دست‌باف، با عشق و حوصله</p>
+        <h1 class="hero__title" id="heroTitle">بافتی از <span>دست‌های هنرمند</span> برای روزهای سرد سال</h1>
+        <p class="hero__text">بافتینه یک فروشگاه آنلاین پوشاک بافت است؛ شال و روسری، پلیور و بلوز، مانتو کاردیگان، دستکش، جوراب، کیف و پاپوش. هر تکه با نخ پشمی و آکریلیک مرغوب و با حوصله بافته می‌شود تا سال‌ها همراهتان بماند و گرم نگهتان دارد.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#products">دیدن محصولات<svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <a class="btn btn--outline btn--lg" href="#guide"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-ruler"></use></svg>راهنمای سایزبندی</a>
+        </div>
+        <ul class="hero__stats" aria-label="آمار بافتینه">
+          <li><strong>۴۰۰+</strong><span>سفارش دست‌باف</span></li>
+          <li><strong>۱۰۰٪</strong><span>نخ مرغوب و رنگ‌ثابت</span></li>
+          <li><strong>۳ تا ۷ روز</strong><span>زمان بافت سفارش اختصاصی</span></li>
+        </ul>
       </div>
-      <div class="stats">
-        <div><b>۱۲+</b><span>مدل شال و بلوز بافت</span></div>
-        <div><b>۱۰۰٪</b><span>دست‌باف و باکیفیت</span></div>
-        <div><b>۲ تا ۵ روز</b><span>زمان بافت سفارشی</span></div>
-      </div>
-    </div>
-    <div class="hero-art">
-      <div class="frame"><img src="assets/hero.webp" alt="شال و بلوز بافت دست‌باف روی زمینه گرم" width="900" height="675" loading="eager"></div>
-      <div class="badge"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span>ارسال سریع به سراسر ایران</div>
-    </div>
-  </div>
-</section>
 
-<section class="cats" id="cats">
-  <div class="wrap">
-    <div class="sec-head"><h2>دسته‌بندی محصولات</h2><p>هر چیزی که برای روزهای سرد لازم دارید</p></div>
-    <div class="cat-grid">
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-shawl.webp" alt="شال و روسری بافت دست‌باف" width="600" height="450" loading="lazy"></div><div class="body"><b>شال و روسری بافت</b><span>ساده، رنگی و پشمی</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-sweater.webp" alt="بلوز و پلیور بافت دست‌باف" width="600" height="450" loading="lazy"></div><div class="body"><b>بلوز و پلیور بافت</b><span>یقه‌گرد، یقه‌اسکی و بافت ساده</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-manto.webp" alt="مانتو بافت دست‌باف روی چوب‌لباسی" width="600" height="450" loading="lazy"></div><div class="body"><b>مانتو بافت</b><span>بلند و نیم‌تنه</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-gloves.webp" alt="دستکش بافت دست‌باف" width="600" height="450" loading="lazy"></div><div class="body"><b>دستکش بافت</b><span>تک‌رنگ و دو‌رنگ</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-socks.webp" alt="جوراب بافت دست‌باف" width="600" height="450" loading="lazy"></div><div class="body"><b>جوراب بافت</b><span>کلفت و گرم</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-bag.webp" alt="کیف بافت دست‌باف" width="600" height="450" loading="lazy"></div><div class="body"><b>کیف بافت</b><span>دوشی و کوچک</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#products"><div class="ph"><img src="assets/cat-shoes.webp" alt="کفش و پاپوش بافت دست‌باف" width="600" height="450" loading="lazy"></div><div class="body"><b>کفش و پاپوش بافت</b><span>گورابی و راحتی</span><span class="arrow">مشاهده محصولات ←</span></div></a>
-      <a class="cat" href="#contact"><div class="ph"><img src="assets/cat-custom.webp" alt="سفارش بافت اختصاصی با نخ و سوزن" width="600" height="450" loading="lazy"></div><div class="body"><b>سفارش اختصاصی</b><span>مدل، رنگ و سایز دلخواه</span><span class="arrow">ثبت سفارش ←</span></div></a>
-    </div>
-  </div>
-</section>
-
-<section class="products" id="products">
-  <div class="wrap">
-    <div class="sec-head"><h2>پرفروش‌ترین محصولات</h2><p>قیمت‌ها نمونه است و با سفارش نهایی می‌شود</p></div>
-    <div class="prod-grid">
-      <article class="prod"><div class="ph"><img src="assets/p-shawl.webp" alt="شال بافت پشمی ساده" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">شال بافت</span><h3>شال بافت پشمی ساده</h3><div class="price">۴۸۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-sweater.webp" alt="بلوز بافت یقه‌گرد" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">بلوز بافت</span><h3>بلوز بافت یقه‌گرد</h3><div class="price">۹۵۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-manto.webp" alt="مانتو بافت بلند" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">مانتو بافت</span><h3>مانتو بافت بلند</h3><div class="price">۱٬۸۵۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-gloves.webp" alt="دستکش بافت دو رنگ" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">دستکش</span><h3>دستکش بافت دو رنگ</h3><div class="price">۲۲۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-socks.webp" alt="جوراب بافت کلفت" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">جوراب بافت</span><h3>جوراب بافت کلفت</h3><div class="price">۱۵۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-bag.webp" alt="کیف بافت دوشی" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">کیف بافت</span><h3>کیف بافت دوشی</h3><div class="price">۵۵۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-shoes.webp" alt="کفش پاپوش بافت" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">کفش بافت</span><h3>کفش پاپوش بافت</h3><div class="price">۳۸۰٬۰۰۰ <small>تومان</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-      <article class="prod"><div class="ph"><img src="assets/p-custom.webp" alt="ست بافت دلخواه شما" width="520" height="520" loading="lazy"></div><div class="body"><span class="lbl">سفارشی</span><h3>ست بافت دلخواه شما</h3><div class="price">استعلام <small>قیمت</small></div><a class="btn btn-terra" href="#contact">سفارش</a></div></article>
-    </div>
-  </div>
-</section>
-
-<section class="why" id="why">
-  <div class="wrap">
-    <div class="sec-head"><h2>چرا بافتینه؟</h2><p>چهار دلیل برای خرید مطمئن</p></div>
-    <div class="why-grid">
-      <div class="why"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.4l6.1-.8z"/></svg></div><b>دست‌باف و یکتا</b><p>هر تکه با دست بافته می‌شود و جزئیاتش منحصربه‌فرد است.</p></div>
-      <div class="why"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v10H4z"/><path d="M8 7V5h8v2"/></svg></div><b>نخ مرغوب</b><p>نخ پشمی و آکریلیک نرم که خارش نمی‌دهد و رنگ ثابت دارد.</p></div>
-      <div class="why"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-7-10a7 7 0 0 1 14 0c0 5.6-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div><b>سفارش با سایز شما</b><p>رنگ، مدل و اندازه را می‌گویید، ما برایتان می‌بافیم.</p></div>
-      <div class="why"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><b>ارسال به همه‌جا</b><p>ارسال با پست و پیک به سراسر ایران، بسته‌بندی تمیز و هدیه‌پیچ.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="strip">
-  <div class="wrap">
-    <div><b>دنبال یک مدل خاص هستید؟</b><p>عکس یا مدل مورد نظرتان را بفرستید تا برایتان ببافیم.</p></div>
-    <a class="btn btn-terra" href="#contact">سفارش اختصاصی</a>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-head"><h2>تماس و ثبت سفارش</h2><p>مشاوره و انتخاب رنگ رایگان است</p></div>
-    <div class="contact-grid">
-      <div class="box">
-        <h3>سفارش خود را ثبت کنید</h3>
-        <p>برای سفارش، شماره، مدل و رنگ دلخواه را بفرستید. سفارش‌های اختصاصی ۲ تا ۵ روز کاری زمان می‌برد.</p>
-        <div class="c-list">
-          <a href="tel:09192477435"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg></span><span dir="ltr">0919 247 7435<small>تماس و واتس‌اپ</small></span></a>
-          <a href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span><span>اینستاگرام فروشگاه<small>عکس محصولات جدید هر هفته</small></span></a>
+      <div class="hero__media">
+        <div class="hero__frame">
+          <img class="hero__img" src="assets/hero.webp" alt="پلیورها و شال‌های بافت دست‌باف در رنگ‌های کرم، آجری و خردلی کنار کلافه‌های نخ پشمی" width="1000" height="743" fetchpriority="high" decoding="async">
+        </div>
+        <div class="hero-float hero-float--badge">
+          <span class="hero-float__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+          <span class="hero-float__text"><strong>بافت باکیفیت</strong><small>با نخ ضدخارش و رنگ‌ثابت</small></span>
+        </div>
+        <div class="hero-float hero-float--rating">
+          <span class="stars" style="--rating:4.9" role="img" aria-label="امتیاز ۴٫۹ از ۵"></span>
+          <span class="hero-float__text"><strong>۴٫۹ از ۵</strong><small>رضایت خریداران بافتینه</small></span>
         </div>
       </div>
-      <div class="side">
-        <b>رنگ و مدل را با هم انتخاب کنیم</b>
-        <p>نمی‌دانید چه رنگی به پالت لباس‌هایتان می‌آید؟ عکس بفرستید و پیشنهاد بگیرید.</p>
-        <a class="btn btn-terra" href="tel:09192477435">تماس با ما</a>
+    </div>
+  </section>
+
+  <!-- نوار اعتماد -->
+  <section class="trust" aria-label="مزیت‌های خرید از بافتینه">
+    <div class="container trust__grid">
+      <div class="trust__item">
+        <span class="trust__ic" aria-hidden="true"><svg class="icon"><use href="#i-truck"></use></svg></span>
+        <div><strong>ارسال به سراسر ایران</strong><span>پست پیشتاز، تیپاکس و پیک</span></div>
       </div>
+      <div class="trust__item">
+        <span class="trust__ic" aria-hidden="true"><svg class="icon"><use href="#i-yarn"></use></svg></span>
+        <div><strong>کیفیت نخ</strong><span>پشم، مرینو و آکریلیک ضدخارش</span></div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__ic" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+        <div><strong>ضمانت کیفیت</strong><span>تعویض و اصلاح تا ۷ روز</span></div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__ic" aria-hidden="true"><svg class="icon"><use href="#i-ruler"></use></svg></span>
+        <div><strong>سایز دلخواه شما</strong><span>بافت اختصاصی با اندازه خودتان</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- دسته‌بندی‌ها -->
+  <section class="section categories" id="categories" aria-labelledby="categoriesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow eyebrow--olive">خرید بر اساس دسته</p>
+          <h2 class="sec-title" id="categoriesTitle">دسته‌بندی محصولات بافتینه</h2>
+        </div>
+        <p class="sec-lead">از شال و روسری که همیشه به کار می‌آید تا جوراب و پاپوش گرم برای شب‌های سرد؛ روی هر دسته بزنید تا محصولات مربوط به آن را ببینید.</p>
+      </div>
+
+      <div class="cat-grid">
+        <a class="cat-card" href="#products" data-filter="shawl">
+          <img class="cat-card__img" src="assets/cat-shawl.webp" alt="شال و روسری بافت دست‌باف بافتینه در کنار سوزن بافت و نخ پشمی" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-yarn"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">شال و روسری بافت</span><span class="cat-card__meta">ساده، رنگی و پشمی</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="sweater">
+          <img class="cat-card__img" src="assets/cat-sweater.webp" alt="پلیور و بلوز بافت دست‌باف بافتینه در رنگ‌های کرم و قهوه‌ای" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-heart"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">پلیور و بلوز بافت</span><span class="cat-card__meta">یقه‌گرد، یقه‌اسکی و بافت ساده</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="manto">
+          <img class="cat-card__img" src="assets/cat-manto.webp" alt="مانتو کاردیگان بافت قرمز روی چوب‌لباسی" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">مانتو و کاردیگان</span><span class="cat-card__meta">بلند و نیم‌تنه با دکمه چوبی</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="gloves">
+          <img class="cat-card__img" src="assets/cat-gloves.webp" alt="دستکش بافت دست‌باف قرمز و قهوه‌ای کنار قیچی و نخ گلدوزی" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-scissors"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">دستکش و گرم‌کن</span><span class="cat-card__meta">تک‌رنگ، دورنگ و انگشت‌باز</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="socks">
+          <img class="cat-card__img" src="assets/cat-socks.webp" alt="جوراب‌های بافت رنگارنگ پیچیده‌شده در سبد حصیری" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-leaf"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">جوراب بافت</span><span class="cat-card__meta">کلفت، گرم و بادوام</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="bag">
+          <img class="cat-card__img" src="assets/cat-bag.webp" alt="کیف بافت دوشی با دسته حلقه‌ای و طرح گل‌برجسته" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-gift"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">کیف بافت</span><span class="cat-card__meta">دوشی، کوله و کوچک</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="shoes">
+          <img class="cat-card__img" src="assets/cat-shoes.webp" alt="پاپوش بافت پشمی سفید به پا با شلوار جین" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-award"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">کفش و پاپوش بافت</span><span class="cat-card__meta">راحتی خانه و هدیه</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="cat-card" href="#products" data-filter="custom">
+          <img class="cat-card__img" src="assets/cat-custom.webp" alt="سبد نخ پشمی و کلافه نخ در دست، آماده برای بافت سفارش اختصاصی" width="600" height="450" loading="lazy" decoding="async">
+          <span class="cat-card__shade" aria-hidden="true"></span>
+          <span class="cat-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-yarn"></use></svg></span>
+          <span class="cat-card__body"><span class="cat-card__title">سفارش اختصاصی</span><span class="cat-card__meta">مدل، رنگ و سایز دلخواه شما</span></span>
+          <span class="cat-card__go" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-arrow"></use></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- پیشنهاد ویژه -->
+  <section class="section special" id="offer" aria-labelledby="offerTitle">
+    <div class="container">
+      <div class="special__panel">
+        <div class="special__head">
+          <div>
+            <p class="eyebrow eyebrow--light"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-gift"></use></svg>تخفیف‌های محدود هفته</p>
+            <h2 class="sec-title sec-title--light" id="offerTitle">پیشنهادهای گرم بافتینه</h2>
+            <p class="special__lead">قیمت‌های این هفته تا پایان امروز معتبرند؛ موجودی بعضی مدل‌ها کم است.</p>
+          </div>
+          <div class="special__timer">
+            <span class="special__timer-label">تا پایان پیشنهادها</span>
+            <div class="countdown" id="countdown" role="timer" aria-label="زمان باقی‌مانده تا پایان پیشنهادهای ویژه">
+              <div class="countdown__box"><span class="countdown__num" id="cd-hours">۰۰</span><span class="countdown__label">ساعت</span></div>
+              <span class="countdown__sep" aria-hidden="true">:</span>
+              <div class="countdown__box"><span class="countdown__num" id="cd-minutes">۰۰</span><span class="countdown__label">دقیقه</span></div>
+              <span class="countdown__sep" aria-hidden="true">:</span>
+              <div class="countdown__box"><span class="countdown__num" id="cd-seconds">۰۰</span><span class="countdown__label">ثانیه</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pgrid pgrid--3">
+          <article class="pcard pcard--offer">
+            <div class="pcard__media">
+              <img src="assets/p-socks.webp" alt="جوراب بافت کلفت پشمی بافتینه به رنگ طوسی روشن" width="520" height="520" loading="lazy" decoding="async">
+              <span class="badge badge--off">۲۱٪ تخفیف</span>
+            </div>
+            <div class="pcard__body">
+              <span class="pcard__cat">جوراب بافت</span>
+              <h3 class="pcard__title">جوراب بافت کلفت پشمی</h3>
+              <div class="price"><span class="price__now">۱۵۰٬۰۰۰ <small>تومان</small></span><span class="price__old">۱۹۰٬۰۰۰</span></div>
+              <div class="pcard__actions">
+                <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-socks" data-name="جوراب بافت کلفت پشمی" data-price="150000" data-old="190000" data-img="assets/p-socks.webp" data-cat="جوراب بافت" data-rating="4.9" data-desc="جوراب بافت کلفت با نخ پشمی و آکریلیک، کشسانی مناسب و پاشنه و پنجه تقویت‌شده؛ گرم و بادوام برای استفاده روزانه و سفرهای زمستانی."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="pcard pcard--offer">
+            <div class="pcard__media">
+              <img src="assets/p-gloves.webp" alt="دستکش بافت دورنگ بافتینه با طرح سنتی روی زمینه برفی" width="520" height="520" loading="lazy" decoding="async">
+              <span class="badge badge--off">۲۱٪ تخفیف</span>
+            </div>
+            <div class="pcard__body">
+              <span class="pcard__cat">دستکش بافت</span>
+              <h3 class="pcard__title">دستکش بافت دورنگ</h3>
+              <div class="price"><span class="price__now">۲۲۰٬۰۰۰ <small>تومان</small></span><span class="price__old">۲۸۰٬۰۰۰</span></div>
+              <div class="pcard__actions">
+                <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-gloves" data-name="دستکش بافت دورنگ" data-price="220000" data-old="280000" data-img="assets/p-gloves.webp" data-cat="دستکش بافت" data-rating="4.7" data-desc="دستکش بافت دورنگ با طرح سنتی و آستر نرم؛ گرم نگه‌دارنده انگشتان در سردترین روزها و هدیه‌ای دلچسب برای زمستان."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="pcard pcard--offer">
+            <div class="pcard__media">
+              <img src="assets/p-shoes.webp" alt="پاپوش بافت پشمی بافتینه به رنگ کرم روی زمینه روشن" width="520" height="520" loading="lazy" decoding="async">
+              <span class="badge badge--off">۱۷٪ تخفیف</span>
+            </div>
+            <div class="pcard__body">
+              <span class="pcard__cat">پاپوش بافت</span>
+              <h3 class="pcard__title">پاپوش بافت پشمی</h3>
+              <div class="price"><span class="price__now">۳۸۰٬۰۰۰ <small>تومان</small></span><span class="price__old">۴۶۰٬۰۰۰</span></div>
+              <div class="pcard__actions">
+                <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-shoes" data-name="پاپوش بافت پشمی" data-price="380000" data-old="460000" data-img="assets/p-shoes.webp" data-cat="کفش و پاپوش" data-rating="4.9" data-desc="پاپوش بافت پشمی با کفی نرم و زیره ضدلغزش؛ گرمای خانه را برای پاهای شما می‌آورد و برای هدیه دادن هم انتخاب محبوبی است."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- پرفروش‌ها -->
+  <section class="section bestsellers" id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow eyebrow--olive">محبوب‌ترین‌های مشتریان</p>
+          <h2 class="sec-title" id="productsTitle">پرفروش‌ترین محصولات بافتینه</h2>
+        </div>
+        <p class="sec-lead">هر محصول با دست و با نخ مرغوب بافته می‌شود. برای دیدن جزئیات، سایز و رنگ‌ها روی «سفارش» بزنید.</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="فیلتر دسته‌بندی محصولات">
+        <button type="button" class="chip is-active" data-cat="all" aria-pressed="true">همه محصولات</button>
+        <button type="button" class="chip" data-cat="shawl" aria-pressed="false">شال و روسری</button>
+        <button type="button" class="chip" data-cat="sweater" aria-pressed="false">پلیور و بلوز</button>
+        <button type="button" class="chip" data-cat="manto" aria-pressed="false">مانتو و کاردیگان</button>
+        <button type="button" class="chip" data-cat="gloves" aria-pressed="false">دستکش</button>
+        <button type="button" class="chip" data-cat="socks" aria-pressed="false">جوراب</button>
+        <button type="button" class="chip" data-cat="bag" aria-pressed="false">کیف</button>
+        <button type="button" class="chip" data-cat="shoes" aria-pressed="false">پاپوش</button>
+        <button type="button" class="chip" data-cat="custom" aria-pressed="false">سفارش اختصاصی</button>
+      </div>
+      <p class="bs-count" id="bsCount" role="status" aria-live="polite">نمایش ۸ محصول</p>
+
+      <div class="pgrid pgrid--4" id="bsGrid">
+        <article class="pcard" data-cat="shawl" data-search="شال روسری بافت پشمی ساده کرم شکلاتی زیتونی">
+          <div class="pcard__media">
+            <img src="assets/p-shawl.webp" alt="شال و روسری بافت پشمی ساده بافتینه در رنگ‌های طبیعی" width="520" height="520" loading="lazy" decoding="async">
+            <span class="badge badge--best">پرفروش</span>
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">شال و روسری بافت</span>
+            <h3 class="pcard__title">شال و روسری بافت پشمی ساده</h3>
+            <div class="rating"><span class="stars" style="--rating:4.9" role="img" aria-label="امتیاز ۴٫۹ از ۵"></span><span class="rating__num">۴٫۹</span></div>
+            <div class="price"><span class="price__now">۴۸۰٬۰۰۰ <small>تومان</small></span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-shawl" data-name="شال و روسری بافت پشمی ساده" data-price="480000" data-img="assets/p-shawl.webp" data-cat="شال و روسری بافت" data-rating="4.9" data-desc="شال و روسری بافت با نخ پشمی نرم و رنگ‌ثابت؛ سبک، گرم و مناسب روزهای سرد سال. در رنگ‌های کرم، شکلاتی، زیتونی و شتری بافته می‌شود."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="sweater" data-search="پلیور بلوز بافت یقه گرد یقه گردن">
+          <div class="pcard__media">
+            <img src="assets/p-sweater.webp" alt="پلیور بافت یقه‌گرد بافتینه با بافت متوسط" width="520" height="520" loading="lazy" decoding="async">
+            <span class="badge badge--best">پرفروش</span>
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">پلیور و بلوز بافت</span>
+            <h3 class="pcard__title">پلیور بافت یقه‌گرد</h3>
+            <div class="rating"><span class="stars" style="--rating:4.8" role="img" aria-label="امتیاز ۴٫۸ از ۵"></span><span class="rating__num">۴٫۸</span></div>
+            <div class="price"><span class="price__now">۹۵۰٬۰۰۰ <small>تومان</small></span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-sweater" data-name="پلیور بافت یقه‌گرد" data-price="950000" data-img="assets/p-sweater.webp" data-cat="پلیور و بلوز بافت" data-rating="4.8" data-desc="پلیور بافت یقه‌گرد با بافت متوسط و نخ ضدخارش؛ خوش‌ایستا و مناسب استفاده روزمره و محل کار. در سایزهای S تا XXL و چند رنگ گرم بافته می‌شود."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="manto" data-search="مانتو کاردیگان بافت بلند کرم دکمه چوبی">
+          <div class="pcard__media">
+            <img src="assets/p-manto.webp" alt="مانتو کاردیگان بافت بلند کرم با دکمه‌های چوبی" width="520" height="520" loading="lazy" decoding="async">
+            <span class="badge badge--best">پرفروش</span>
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">مانتو و کاردیگان</span>
+            <h3 class="pcard__title">مانتو کاردیگان بافت بلند</h3>
+            <div class="rating"><span class="stars" style="--rating:4.8" role="img" aria-label="امتیاز ۴٫۸ از ۵"></span><span class="rating__num">۴٫۸</span></div>
+            <div class="price"><span class="price__now">۱٬۸۵۰٬۰۰۰ <small>تومان</small></span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-manto" data-name="مانتو کاردیگان بافت بلند" data-price="1850000" data-img="assets/p-manto.webp" data-cat="مانتو و کاردیگان" data-rating="4.8" data-desc="مانتو کاردیگان بافت بلند با بافت درشت و دکمه‌های چوبی؛ گرم، شیک و قابل پوشیدن روی مانتو، شلوار و دامن. قد و قد آستین به دلخواه شما بافته می‌شود."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="gloves" data-search="دستکش بافت دو رنگ زمستانی">
+          <div class="pcard__media">
+            <img src="assets/p-gloves.webp" alt="دستکش بافت دورنگ با طرح سنتی" width="520" height="520" loading="lazy" decoding="async">
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">دستکش و گرم‌کن</span>
+            <h3 class="pcard__title">دستکش بافت دورنگ</h3>
+            <div class="rating"><span class="stars" style="--rating:4.7" role="img" aria-label="امتیاز ۴٫۷ از ۵"></span><span class="rating__num">۴٫۷</span></div>
+            <div class="price"><span class="price__now">۲۲۰٬۰۰۰ <small>تومان</small></span><span class="price__old">۲۸۰٬۰۰۰</span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-gloves" data-name="دستکش بافت دورنگ" data-price="220000" data-old="280000" data-img="assets/p-gloves.webp" data-cat="دستکش و گرم‌کن" data-rating="4.7" data-desc="دستکش بافت دورنگ با طرح سنتی و آستر نرم؛ گرم نگه‌دارنده انگشتان در سردترین روزها و هدیه‌ای دلچسب برای زمستان."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="socks" data-search="جوراب بافت کلفت پشمی گرم">
+          <div class="pcard__media">
+            <img src="assets/p-socks.webp" alt="جوراب بافت کلفت پشمی طوسی به پا" width="520" height="520" loading="lazy" decoding="async">
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">جوراب بافت</span>
+            <h3 class="pcard__title">جوراب بافت کلفت پشمی</h3>
+            <div class="rating"><span class="stars" style="--rating:4.9" role="img" aria-label="امتیاز ۴٫۹ از ۵"></span><span class="rating__num">۴٫۹</span></div>
+            <div class="price"><span class="price__now">۱۵۰٬۰۰۰ <small>تومان</small></span><span class="price__old">۱۹۰٬۰۰۰</span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-socks" data-name="جوراب بافت کلفت پشمی" data-price="150000" data-old="190000" data-img="assets/p-socks.webp" data-cat="جوراب بافت" data-rating="4.9" data-desc="جوراب بافت کلفت با نخ پشمی و آکریلیک، کشسانی مناسب و پاشنه و پنجه تقویت‌شده؛ گرم و بادوام برای استفاده روزانه و سفرهای زمستانی."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="bag" data-search="کیف بافت دوشی دستباف">
+          <div class="pcard__media">
+            <img src="assets/p-bag.webp" alt="کیف بافت دوشی دست‌باف کنار کلافه نخ و چراغ نفتی" width="520" height="520" loading="lazy" decoding="async">
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">کیف بافت</span>
+            <h3 class="pcard__title">کیف بافت دوشی</h3>
+            <div class="rating"><span class="stars" style="--rating:4.8" role="img" aria-label="امتیاز ۴٫۸ از ۵"></span><span class="rating__num">۴٫۸</span></div>
+            <div class="price"><span class="price__now">۵۵۰٬۰۰۰ <small>تومان</small></span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-bag" data-name="کیف بافت دوشی" data-price="550000" data-img="assets/p-bag.webp" data-cat="کیف بافت" data-rating="4.8" data-desc="کیف بافت دوشی با بافت متراکم و بند قابل تنظیم؛ جادار برای وسایل روزمره، سبک و مقاوم. با آستر پارچه‌ای و بندینک داخلی دوخته می‌شود."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="shoes" data-search="پاپوش کفش بافت پشمی">
+          <div class="pcard__media">
+            <img src="assets/p-shoes.webp" alt="پاپوش بافت پشمی کرم با کفی نرم" width="520" height="520" loading="lazy" decoding="async">
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">کفش و پاپوش</span>
+            <h3 class="pcard__title">پاپوش بافت پشمی</h3>
+            <div class="rating"><span class="stars" style="--rating:4.9" role="img" aria-label="امتیاز ۴٫۹ از ۵"></span><span class="rating__num">۴٫۹</span></div>
+            <div class="price"><span class="price__now">۳۸۰٬۰۰۰ <small>تومان</small></span><span class="price__old">۴۶۰٬۰۰۰</span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-shoes" data-name="پاپوش بافت پشمی" data-price="380000" data-old="460000" data-img="assets/p-shoes.webp" data-cat="کفش و پاپوش" data-rating="4.9" data-desc="پاپوش بافت پشمی با کفی نرم و زیره ضدلغزش؛ گرمای خانه را برای پاهای شما می‌آورد و برای هدیه دادن هم انتخاب محبوبی است."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-cat="custom" data-search="ست بافت اختصاصی کلاه شال دستکش سفارشی">
+          <div class="pcard__media">
+            <img src="assets/p-custom.webp" alt="ست بافت اختصاصی بافتینه شامل کلاه و شال کنار کلافه نخ و سوزن" width="520" height="520" loading="lazy" decoding="async">
+            <span class="badge badge--custom">سفارشی</span>
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__cat">سفارش اختصاصی</span>
+            <h3 class="pcard__title">ست بافت دلخواه شما</h3>
+            <div class="rating"><span class="stars" style="--rating:5" role="img" aria-label="امتیاز ۵ از ۵"></span><span class="rating__num">۵</span></div>
+            <div class="price"><span class="price__now">از ۶۵۰٬۰۰۰ <small>تومان</small></span></div>
+            <div class="pcard__actions">
+              <button type="button" class="btn btn--primary btn--sm js-add" data-id="p-custom" data-name="ست بافت اختصاصی (کلاه، شال، دستکش)" data-price="650000" data-img="assets/p-custom.webp" data-cat="سفارش اختصاصی" data-rating="5" data-desc="ست بافت اختصاصی شامل کلاه، شال و دستکش با رنگ و نخ دلخواه شما. عکس یا توضیح مدل را بفرستید تا قیمت نهایی و زمان بافت را اعلام کنیم."><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg><span>افزودن به سبد</span></button>
+              <button type="button" class="btn btn--ghost btn--sm js-view">سفارش</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="bs-empty" id="bsEmpty" hidden>محصولی با این فیلتر پیدا نشد. لطفاً دسته دیگری را انتخاب کنید یا در واتساپ از ما بپرسید.</p>
+    </div>
+  </section>
+
+  <!-- داستان برند -->
+  <section class="section about" id="about" aria-labelledby="aboutTitle">
+    <div class="container about__inner">
+      <div class="about__media">
+        <img src="assets/cat-custom.webp" alt="سبد نخ‌های پشمی بافتینه و کلافه نخ در دست، آغاز یک سفارش دست‌باف" width="600" height="450" loading="lazy" decoding="async">
+        <div class="about__stat">
+          <strong>از ۱۳۹۶</strong>
+          <span>سال‌ها تجربه بافت سفارشی</span>
+        </div>
+      </div>
+      <div class="about__content">
+        <p class="eyebrow eyebrow--olive">داستان بافتینه</p>
+        <h2 class="sec-title" id="aboutTitle">از یک کلاف نخ تا گرمای یک خانه</h2>
+        <p>بافتینه از یک کارگاه کوچک و یک علاقه ساده شروع شد: بافت با دست. در این سال‌ها صدها شال، پلیور، مانتو و جوراب بافت را با دست و سوزن بافته‌ایم و برای مشتریانی در تهران، اصفهان، شیراز، رشت و شهرهای کوچک و بزرگ فرستاده‌ایم.</p>
+        <p>کار ما با انتخاب نخ شروع می‌شود. نخ را قبل از بافت می‌شوییم، نرمی و رنگ‌ثابت بودنش را می‌سنجیم و بعد مدل را می‌بافیم. برای همین است که مشتری‌های بافتینه معمولاً برمی‌گردند و سایز و رنگ دیگری سفارش می‌دهند.</p>
+        <ul class="about__list">
+          <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg>بافت کاملاً دست‌باف و کنترل‌شده در هر مرحله</li>
+          <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg>نخ پشمی، مرینو و آکریلیک ضدخارش با رنگ‌ثابت</li>
+          <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg>امکان سفارش با مدل، رنگ و سایز دلخواه</li>
+          <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg>بسته‌بندی تمیز و امکان هدیه‌پیچ برای عزیزان</li>
+        </ul>
+        <div class="about__actions">
+          <a class="btn btn--primary" href="#products">دیدن محصولات دست‌باف</a>
+          <a class="btn btn--outline" href="#contact">گفت‌وگو با ما</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- چرا بافتینه -->
+  <section class="section why" id="why" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <div>
+          <p class="eyebrow eyebrow--olive">چرا بافتینه؟</p>
+          <h2 class="sec-title" id="whyTitle">چهار دلیل برای خرید مطمئن پوشاک بافت</h2>
+        </div>
+      </div>
+      <div class="why-grid">
+        <article class="why-card">
+          <span class="why-card__ic" aria-hidden="true"><svg class="icon"><use href="#i-yarn"></use></svg></span>
+          <h3>کیفیت نخ</h3>
+          <p>نخ‌های پشمی، مرینو و آکریلیک ضدخارش را قبل از بافت می‌شوییم و نرم می‌کنیم. رنگ‌ها ثابت‌اند و بعد از چند شست‌وشو تغییر نمی‌کنند.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-card__ic" aria-hidden="true"><svg class="icon"><use href="#i-truck"></use></svg></span>
+          <h3>ارسال مطمئن</h3>
+          <p>سفارش‌ها در بسته‌بندی تمیز و مقاوم ارسال می‌شوند. برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ارسال رایگان است و کد رهگیری در اختیارتان قرار می‌گیرد.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-card__ic" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+          <h3>ضمانت کیفیت</h3>
+          <p>اگر تا ۷ روز بعد از دریافت، ایراد بافت یا دوخت داشتید، عکس بفرستید تا بررسی کنیم و بدون هزینه تعویض یا اصلاح شود.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-card__ic" aria-hidden="true"><svg class="icon"><use href="#i-ruler"></use></svg></span>
+          <h3>سایزبندی دقیق</h3>
+          <p>جدول سایز دقیق داریم و اگر سایز شما بین دو عدد بود، با گرفتن دور سینه و قد، لباس را دقیقاً با اندازه خودتان می‌بافیم.</p>
+        </article>
+      </div>
+
+      <div class="steps" aria-label="مراحل سفارش در بافتینه">
+        <div class="step"><span class="step__num">۱</span><strong>انتخاب مدل و نخ</strong><p>از میان محصولات سایت انتخاب می‌کنید یا عکس مدل موردنظرتان را می‌فرستید.</p></div>
+        <div class="step"><span class="step__num">۲</span><strong>هماهنگی رنگ و سایز</strong><p>رنگ، سایز و نوع نخ را تأیید می‌کنیم و قیمت و زمان بافت را اعلام می‌شود.</p></div>
+        <div class="step"><span class="step__num">۳</span><strong>بافت سفارش</strong><p>هر سفارش با دست بافته، پرداخت و کنترل کیفیت می‌شود.</p></div>
+        <div class="step"><span class="step__num">۴</span><strong>بسته‌بندی و ارسال</strong><p>سفارش تمیز بسته‌بندی و با کد رهگیری به دست شما می‌رسد.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- راهنمای خرید و سایزبندی -->
+  <section class="section guide" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow eyebrow--olive">راهنمای خرید</p>
+          <h2 class="sec-title" id="guideTitle">سایز، جنس و نگهداری لباس بافت</h2>
+        </div>
+        <p class="sec-lead">قبل از سفارش، این جدول را ببینید. اگر باز هم مطمئن نبودید، شماره‌تان را بفرستید تا مشاوره رایگان بگیرید.</p>
+      </div>
+
+      <div class="guide__grid">
+        <div class="size-card">
+          <h3 class="size-card__title"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-ruler"></use></svg>جدول سایزبندی لباس‌های بافت (سانتی‌متر)</h3>
+          <div class="table-wrap">
+            <table class="size-table">
+              <thead>
+                <tr><th scope="col">سایز</th><th scope="col">دور سینه</th><th scope="col">قد لباس</th><th scope="col">قد آستین</th><th scope="col">دور بازو</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>S</td><td>۸۸ تا ۹۴</td><td>۶۰</td><td>۵۸</td><td>۲۸</td></tr>
+                <tr><td>M</td><td>۹۴ تا ۱۰۰</td><td>۶۳</td><td>۶۰</td><td>۳۰</td></tr>
+                <tr><td>L</td><td>۱۰۰ تا ۱۰۶</td><td>۶۶</td><td>۶۲</td><td>۳۲</td></tr>
+                <tr><td>XL</td><td>۱۰۶ تا ۱۱۲</td><td>۶۹</td><td>۶۴</td><td>۳۴</td></tr>
+                <tr><td>XXL</td><td>۱۱۲ تا ۱۲۰</td><td>۷۲</td><td>۶۶</td><td>۳۶</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="size-card__note">سایزبندی شال و روسری، کیف و پاپوش با شماره‌های استاندارد و توضیح محصول مشخص می‌شود. برای لباس‌های بافت، اگر بین دو سایز هستید، سایز بزرگ‌تر را انتخاب کنید.</p>
+        </div>
+
+        <div class="guide-cards">
+          <article class="guide-card">
+            <span class="guide-card__num">۱</span>
+            <div>
+              <h3>سایز خود را چطور اندازه بگیریم؟</h3>
+              <p>متر را دور سینه در بلندترین نقطه بگیرید، بدون اینکه سفت بکشید. قد لباس را از کنار گردن تا پایین‌ترین قسمت دلخواه اندازه بگیرید. همین دو عدد برای انتخاب اکثر مدل‌ها کافی است.</p>
+            </div>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__num">۲</span>
+            <div>
+              <h3>جنس نخ را بر اساس کاربرد انتخاب کنید</h3>
+              <p>برای سرما و فضای باز، نخ پشمی و مرینو گرم‌تر و ماندگارتر است. برای پوست حساس یا استفاده طولانی، آکریلیک ضدخارش نرم‌تر و سبک‌تر است. اگر شک دارید، بگویید تا پیشنهاد بدهیم.</p>
+            </div>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__num">۳</span>
+            <div>
+              <h3>شست‌وشو و نگهداری درست</h3>
+              <p>با آب سرد و مایع ملایم با دست بشویید، نچلانید و روی حوله لوله کنید. لباس را در سایه و روی سطح صاف پهن کنید تا خشک شود؛ آویز کردن لباس خیس باعث کش‌آمدن آن می‌شود.</p>
+            </div>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__num">۴</span>
+            <div>
+              <h3>سفارش هدیه و بسته‌بندی</h3>
+              <p>برای هدیه، رنگ و سایز گیرنده را بگویید؛ سلیقه‌های رایج را پیشنهاد می‌دهیم. بسته‌بندی کادویی و یادداشت هدیه رایگان است و می‌توانیم سفارش را مستقیم برای گیرنده بفرستیم.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- بنر سفارش اختصاصی -->
+  <section class="custom-banner" aria-labelledby="customTitle">
+    <div class="container custom-banner__inner">
+      <div>
+        <p class="eyebrow eyebrow--light"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-yarn"></use></svg>سفارش اختصاصی بافتینه</p>
+        <h2 class="sec-title sec-title--light" id="customTitle">مدل، رنگ و سایز دلخواهتان را برایمان بفرستید</h2>
+        <p>عکس یا توضیح مدلی که دوست دارید را در واتساپ بفرستید. رنگ نخ و سایز را با هم انتخاب می‌کنیم و ۳ تا ۷ روز کاری بعد، سفارش شما آماده ارسال است.</p>
+      </div>
+      <div class="custom-banner__actions">
+        <a class="btn btn--whatsapp btn--lg" href="https://wa.me/989192477435?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%A7%D9%81%D8%AA%DB%8C%D9%86%D9%87%D8%8C%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85%20%DB%8C%DA%A9%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C%20%D8%A8%D8%AB%D8%A8%D8%A7%D8%AA%20%DA%A9%D9%86%D9%85." target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>سفارش در واتساپ</a>
+        <a class="btn btn--light btn--lg" href="tel:09105929795"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"></use></svg>۰۹۱۰ ۵۹۲ ۹۷۹۵</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- مجله بافت -->
+  <section class="section blog" id="blog" aria-labelledby="blogTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow eyebrow--olive">مجله بافت</p>
+          <h2 class="sec-title" id="blogTitle">راهنماها و مقاله‌های بافتینه</h2>
+        </div>
+        <p class="sec-lead">چند مقاله کوتاه که خرید و نگهداری پوشاک بافت را برایتان راحت‌تر می‌کند.</p>
+      </div>
+
+      <div class="blog-grid">
+        <article class="bcard">
+          <div class="bcard__media">
+            <img src="assets/cat-shawl.webp" alt="شال و روسری بافت دست‌باف زمستانی روی هم چیده‌شده با سوزن بافت" width="600" height="450" loading="lazy" decoding="async">
+            <span class="bcard__tag">راهنمای خرید</span>
+          </div>
+          <div class="bcard__body">
+            <div class="bcard__meta"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-clock"></use></svg><span>۵ دقیقه مطالعه</span><span aria-hidden="true">•</span><time datetime="2026-12-09">۱۸ آذر ۱۴۰۵</time></div>
+            <h3>راهنمای کامل انتخاب شال و روسری بافت برای زمستان</h3>
+            <p>از تفاوت شال پشمی و آکریلیک تا انتخاب رنگ و اندازه مناسب؛ هرچیزی که برای خریدن یک شال گرم و شیک لازم است بدانید.</p>
+            <button type="button" class="bcard__more js-article" data-article="shawl">خواندن مقاله<svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </article>
+
+        <article class="bcard">
+          <div class="bcard__media">
+            <img src="assets/cat-sweater.webp" alt="پلیورهای بافت قهوه‌ای و زیتونی روی هم چیده‌شده" width="600" height="450" loading="lazy" decoding="async">
+            <span class="bcard__tag">نگهداری لباس</span>
+          </div>
+          <div class="bcard__body">
+            <div class="bcard__meta"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-clock"></use></svg><span>۴ دقیقه مطالعه</span><span aria-hidden="true">•</span><time datetime="2026-11-26">۵ آذر ۱۴۰۵</time></div>
+            <h3>چطور لباس بافت را بشوییم که کش نیاید و پشمی نشود؟</h3>
+            <p>شست‌وشوی دستی، گرفتن آب بدون پیچاندن، خشک‌کردن درازکش و چند نکته کوچک برای اینکه لباس بافت سال‌ها نو بماند.</p>
+            <button type="button" class="bcard__more js-article" data-article="care">خواندن مقاله<svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </article>
+
+        <article class="bcard">
+          <div class="bcard__media">
+            <img src="assets/cat-manto.webp" alt="مانتو کاردیگان بافت قرمز روی چوب‌لباسی" width="600" height="450" loading="lazy" decoding="async">
+            <span class="bcard__tag">سایزبندی</span>
+          </div>
+          <div class="bcard__body">
+            <div class="bcard__meta"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-clock"></use></svg><span>۶ دقیقه مطالعه</span><span aria-hidden="true">•</span><time datetime="2026-11-12">۲۱ آبان ۱۴۰۵</time></div>
+            <h3>پلیور و مانتو بافت را با چه سایزی بخریم؟</h3>
+            <p>روش اندازه‌گیری دور سینه و قد لباس، معنی سایز S تا XXL و اینکه چه زمانی باید سایز بزرگ‌تر یا بافت سفارشی انتخاب کنید.</p>
+            <button type="button" class="bcard__more js-article" data-article="size">خواندن مقاله<svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- نظر مشتریان -->
+  <section class="section testimonials" id="testimonials" aria-labelledby="testimonialsTitle">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <div>
+          <p class="eyebrow eyebrow--olive">نظر مشتریان</p>
+          <h2 class="sec-title" id="testimonialsTitle">خریداران بافتینه چه می‌گویند؟</h2>
+        </div>
+      </div>
+
+      <div class="t-track" id="tTrack">
+        <article class="tcard">
+          <span class="stars" style="--rating:5" role="img" aria-label="امتیاز ۵ از ۵"></span>
+          <p>«شال پشمی را برای مادرم گرفتم. بافتش خیلی تمیز و مرتب است و اصلاً خارش ندارد. بسته‌بندی هم واقعاً قشنگ بود و انگار یک هدیه واقعی تحویل گرفتیم.»</p>
+          <div class="tcard__author"><span class="tcard__avatar" aria-hidden="true">م</span><div><strong>مرضیه رضایی</strong><small>تهران</small></div></div>
+        </article>
+        <article class="tcard">
+          <span class="stars" style="--rating:5" role="img" aria-label="امتیاز ۵ از ۵"></span>
+          <p>«برای قد و سایز من که معمولاً لباس آماده اندازه‌ام نیست، پلیور را اختصاصی بافتند. دو روز زودتر از موعد رسید و دقیقاً همان رنگی شد که خواسته بودم.»</p>
+          <div class="tcard__author"><span class="tcard__avatar" aria-hidden="true">س</span><div><strong>سمانه کاظمی</strong><small>اصفهان</small></div></div>
+        </article>
+        <article class="tcard">
+          <span class="stars" style="--rating:4.8" role="img" aria-label="امتیاز ۴٫۸ از ۵"></span>
+          <p>«جوراب و پاپوش‌ها را سفارش دادم؛ جنسشان واقعاً گرم است و بعد از چند بار شست‌وشو هیچ تغییری نکرده. مشاوره در واتساپ هم سریع و صبورانه بود.»</p>
+          <div class="tcard__author"><span class="tcard__avatar" aria-hidden="true">ن</span><div><strong>نگار موسوی</strong><small>شیراز</small></div></div>
+        </article>
+        <article class="tcard">
+          <span class="stars" style="--rating:5" role="img" aria-label="امتیاز ۵ از ۵"></span>
+          <p>«مانتو کاردیگان را برای تولد خواهرم سفارش دادم. عکس را فرستادم و با هم رنگ نخ را انتخاب کردیم. نتیجه از عکسی که فرستاده بودم هم قشنگ‌تر شد!»</p>
+          <div class="tcard__author"><span class="tcard__avatar" aria-hidden="true">ا</span><div><strong>الهام احمدی</strong><small>رشت</small></div></div>
+        </article>
+      </div>
+      <div class="t-nav">
+        <button type="button" class="icon-btn" id="tPrev" aria-label="نظر قبلی"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        <div class="t-dots" id="tDots" aria-hidden="true"></div>
+        <button type="button" class="icon-btn" id="tNext" aria-label="نظر بعدی"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- سوالات متداول -->
+  <section class="section faq" id="faq" aria-labelledby="faqTitle">
+    <div class="container faq__inner">
+      <div class="faq__intro">
+        <p class="eyebrow eyebrow--olive">پرسش‌های پرتکرار</p>
+        <h2 class="sec-title" id="faqTitle">هر سوالی دارید، این‌جا جوابش را ببینید</h2>
+        <p>اگر جواب سوال‌تان را پیدا نکردید، در واتساپ پیام بدهید؛ معمولاً در کمتر از یک ساعت پاسخ می‌دهیم.</p>
+        <div class="faq__contact">
+          <a class="btn btn--whatsapp" href="https://wa.me/989192477435?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%A7%D9%81%D8%AA%DB%8C%D9%86%D9%87%D8%8C%20%DB%8C%DA%A9%20%D8%B3%D9%88%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B4%D8%AA%D9%85." target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>پرسیدن سوال در واتساپ</a>
+          <a class="btn btn--outline" href="tel:09105929795"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"></use></svg>تماس تلفنی</a>
+        </div>
+      </div>
+
+      <div class="faq__list">
+        <div class="faq__item is-open">
+          <button type="button" class="faq__q" aria-expanded="true">ارسال سفارش چقدر طول می‌کشد و هزینه‌اش چقدر است؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>سفارش‌های موجود معمولاً ۲ تا ۴ روز کاری و سفارش‌های اختصاصی ۳ تا ۷ روز کاری زمان می‌برند. ارسال به سراسر ایران انجام می‌شود و سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ارسال رایگان دارند. کد رهگیری بعد از ارسال برایتان پیامک می‌شود.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">اگر مدل، رنگ یا سایزی که می‌خواهم در سایت نباشد چطور سفارش بدهم؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>عکس یا توضیح مدل موردنظرتان را در واتساپ شماره ۰۹۱۹۲۴۷۷۴۳۵ بفرستید. رنگ، سایز و نوع نخ را با هم انتخاب می‌کنیم و زمان دقیق بافت و قیمت را قبل از شروع کار اعلام می‌کنیم.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">چطور سایز مناسب خودم را انتخاب کنم؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>در بخش <a href="#guide">راهنمای سایزبندی</a> جدول دور سینه و قد لباس را ببینید. اگر بین دو سایز هستید، برای لباس‌های بافت سایز بزرگ‌تر را انتخاب کنید. می‌توانید دور سینه، دور بازو و قد دلخواه را برای ما بفرستید تا لباس دقیقاً با اندازه شما بافته شود.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">نخ محصولات بافتینه چه جنسی است و پوست را اذیت می‌کند؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>از نخ پشمی مرینو، پشم و آکریلیک مرغوب و رنگ‌ثابت استفاده می‌کنیم. همه نخ‌ها قبل از بافت شسته و نرم می‌شوند تا خارش ندهند و حساسیت ایجاد نکنند. اگر پوست حساسی دارید، هنگام سفارش بگویید تا نخ نرم‌تری مثل پشم مرینو یا آکریلیک ضدخارش انتخاب کنیم.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">لباس‌های بافت را چطور بشوییم که کش نیایند؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>با آب سرد یا حداکثر ۳۰ درجه و مایع ملایم، با دست و آرام بشویید. نچلانید؛ لباس را روی حوله سفید پهن و لوله کنید تا آب اضافه گرفته شود، سپس در سایه روی سطح صاف دراز بکشید تا خشک شود. آویز کردن لباس خیس باعث کش‌آمدن آن می‌شود.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">ضمانت کیفیت و تعویض چگونه است؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>همه محصولات با ضمانت کیفیت بافت، دوخت نخ و رنگ‌ثابت عرضه می‌شوند. اگر تا ۷ روز اول ایراد بافت یا دوخت داشتید، عکس مشکل را بفرستید تا بررسی کنیم و در صورت تأیید، تعویض یا اصلاح رایگان انجام شود. لباس‌های اختصاصی هم تا رسیدن به سایز و سلیقه دلخواه شما اصلاح می‌شوند.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">امکان پرداخت در محل یا کارت به کارت وجود دارد؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>بله. در شهرهایی که پیک یا پست پیشتاز دارند، امکان پرداخت در محل فراهم است. برای سایر شهرها مبلغ را کارت به کارت می‌کنید و رسید را برایمان می‌فرستید. برای سفارش‌های اختصاصی، پرداخت بیعانه و تسویه زمان ارسال انجام می‌شود.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button type="button" class="faq__q" aria-expanded="false">آیا بسته‌بندی هدیه برای سفارش‌ها دارید؟<span class="faq__ic" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron"></use></svg></span></button>
+          <div class="faq__a"><div class="faq__a-in"><p>بله. سفارش‌ها در کاغذ کرفت و جعبه تمیز بسته‌بندی می‌شوند و اگر بخواهید، یادداشت هدیه هم داخل بسته می‌گذاریم. برای سفارش هدیه کافی است نام و آدرس گیرنده را بفرستید تا مستقیم برایش ارسال کنیم.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تماس و ثبت سفارش -->
+  <section class="section contact" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow eyebrow--olive">تماس و ثبت سفارش</p>
+          <h2 class="sec-title" id="contactTitle">سفارش یا سوالتان را برای ما بنویسید</h2>
+        </div>
+        <p class="sec-lead">فرم را پر کنید؛ همکاران ما در ساعات کاری (شنبه تا پنجشنبه، ۹ تا ۲۱) در کمترین زمان با شما تماس می‌گیرند. مشاوره رنگ و سایز رایگان است.</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info">
+          <a class="c-row" href="tel:09192477435">
+            <span class="c-row__ic" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"></use></svg></span>
+            <span><strong dir="ltr">۰۹۱۹ ۲۴۷ ۷۴۳۵</strong><small>واتساپ، تماس و پیامک – سفارش و پشتیبانی</small></span>
+          </a>
+          <a class="c-row" href="tel:09105929795">
+            <span class="c-row__ic" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
+            <span><strong dir="ltr">۰۹۱۰ ۵۹۲ ۹۷۹۵</strong><small>مشاوره سفارش اختصاصی و انتخاب نخ</small></span>
+          </a>
+          <a class="c-row" href="mailto:Digibenis@gmail.com">
+            <span class="c-row__ic" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
+            <span><strong dir="ltr">Digibenis@gmail.com</strong><small>همکاری، عمده‌فروشی و پیشنهادها</small></span>
+          </a>
+          <div class="c-row c-row--static">
+            <span class="c-row__ic" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
+            <span><strong>فروش آنلاین – ایران</strong><small>ارسال به تمام شهرها؛ سفارش‌های حضوری با هماهنگی تلفنی</small></span>
+          </div>
+          <div class="c-row c-row--static">
+            <span class="c-row__ic" aria-hidden="true"><svg class="icon"><use href="#i-clock"></use></svg></span>
+            <span><strong>شنبه تا پنجشنبه، ۹ تا ۲۱</strong><small>جمعه‌ها پیام‌های واتساپ در اولین ساعت کاری پاسخ داده می‌شود</small></span>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap">
+          <form class="order-form" id="contactForm" novalidate>
+            <h3 class="order-form__title">فرم سفارش و پیام</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="cfName">نام و نام خانوادگی <span aria-hidden="true">*</span></label>
+                <input type="text" id="cfName" name="name" placeholder="مثلاً سارا محمدی" autocomplete="name">
+                <span class="field-error" id="cfNameErr"></span>
+              </div>
+              <div class="field">
+                <label for="cfPhone">شماره تماس <span aria-hidden="true">*</span></label>
+                <input type="tel" id="cfPhone" name="phone" placeholder="۰۹۱۲۳۴۵۶۷۸۹" inputmode="tel" autocomplete="tel" dir="rtl">
+                <span class="field-error" id="cfPhoneErr"></span>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="cfSubject">موضوع <span aria-hidden="true">*</span></label>
+                <select id="cfSubject" name="subject">
+                  <option value="">انتخاب کنید…</option>
+                  <option value="سفارش محصول">سفارش محصول از سایت</option>
+                  <option value="سفارش اختصاصی">سفارش اختصاصی (مدل، رنگ یا سایز دلخواه)</option>
+                  <option value="مشاوره سایز و نخ">مشاوره سایز و انتخاب نخ</option>
+                  <option value="پیگیری سفارش">پیگیری سفارش</option>
+                  <option value="همکاری و عمده‌فروشی">همکاری و عمده‌فروشی</option>
+                </select>
+                <span class="field-error" id="cfSubjectErr"></span>
+              </div>
+              <div class="field">
+                <label for="cfProduct">محصول یا مدل موردنظر</label>
+                <input type="text" id="cfProduct" name="product" placeholder="مثلاً شال بافت پشمی، رنگ زیتونی">
+              </div>
+            </div>
+            <div class="field">
+              <label for="cfMessage">پیام شما <span aria-hidden="true">*</span></label>
+              <textarea id="cfMessage" name="message" rows="4" placeholder="سایز، رنگ، تعداد و توضیحات لازم را بنویسید…"></textarea>
+              <span class="field-error" id="cfMessageErr"></span>
+            </div>
+            <p class="form-msg" id="cfMsg" role="status" aria-live="polite"></p>
+            <div class="order-form__actions">
+              <button type="submit" class="btn btn--primary btn--lg"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-send"></use></svg>ثبت درخواست</button>
+              <button type="button" class="btn btn--whatsapp btn--lg" id="cfWhatsapp"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>ارسال در واتساپ</button>
+            </div>
+            <p class="order-form__note">اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌شود و در اختیار کسی قرار نمی‌گیرد.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- فوتر -->
+<footer class="footer" id="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <a class="logo logo--light" href="#home" aria-label="بافتینه – صفحه اصلی">
+        <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 4c2.2 3 2.2 6 0 8.8S2.8 18.8 5 21M12 4c2.2 3 2.2 6 0 8.8s-2.2 6 0 8.2M19 4c2.2 3 2.2 6 0 8.8s-2.2 6 0 8.2"/></svg></span>
+        <span class="logo__text">بافتینه<small>پوشاک بافت دست‌باف</small></span>
+      </a>
+      <p>بافتینه فروشگاه آنلاین پوشاک بافت و دست‌باف است؛ شال و روسری، پلیور و بلوز، مانتو، دستکش، جوراب، کیف و پاپوش با نخ مرغوب و بافت دست. از انتخاب نخ تا ارسال، کنار شما هستیم.</p>
+      <div class="footer__social" aria-label="شبکه‌های اجتماعی بافتینه">
+        <a href="https://wa.me/989192477435" target="_blank" rel="noopener" aria-label="واتساپ بافتینه"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="اینستاگرام بافتینه"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+        <a href="https://t.me/" target="_blank" rel="noopener" aria-label="تلگرام بافتینه"><svg class="icon" aria-hidden="true"><use href="#i-telegram"></use></svg></a>
+        <a href="mailto:Digibenis@gmail.com" aria-label="ایمیل بافتینه"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h3>دسته‌بندی‌ها</h3>
+      <a href="#products" data-filter="shawl">شال و روسری بافت</a>
+      <a href="#products" data-filter="sweater">پلیور و بلوز بافت</a>
+      <a href="#products" data-filter="manto">مانتو و کاردیگان</a>
+      <a href="#products" data-filter="gloves">دستکش و گرم‌کن</a>
+      <a href="#products" data-filter="socks">جوراب بافت</a>
+      <a href="#products" data-filter="bag">کیف بافت</a>
+      <a href="#products" data-filter="shoes">کفش و پاپوش بافت</a>
+    </div>
+
+    <div class="footer__col">
+      <h3>دسترسی سریع</h3>
+      <a href="#home">صفحه اصلی</a>
+      <a href="#offer">پیشنهادهای ویژه</a>
+      <a href="#about">داستان بافتینه</a>
+      <a href="#why">چرا بافتینه؟</a>
+      <a href="#guide">راهنمای خرید و سایزبندی</a>
+      <a href="#blog">مجله بافت</a>
+      <a href="#faq">سوالات متداول</a>
+      <a href="#contact">تماس و ثبت سفارش</a>
+    </div>
+
+    <div class="footer__col footer__contact">
+      <h3>راه‌های ارتباطی</h3>
+      <a href="tel:09192477435"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-phone"></use></svg><span dir="ltr">۰۹۱۹ ۲۴۷ ۷۴۳۵</span></a>
+      <a href="tel:09105929795"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-phone"></use></svg><span dir="ltr">۰۹۱۰ ۵۹۲ ۹۷۹۵</span></a>
+      <a href="mailto:Digibenis@gmail.com"><svg class="icon icon--xs" aria-hidden="true"><use href="#i-mail"></use></svg><span dir="ltr">Digibenis@gmail.com</span></a>
+      <p><svg class="icon icon--xs" aria-hidden="true"><use href="#i-pin"></use></svg>فروش آنلاین – ارسال به سراسر ایران</p>
+      <p><svg class="icon icon--xs" aria-hidden="true"><use href="#i-clock"></use></svg>شنبه تا پنجشنبه، ۹ تا ۲۱</p>
+      <a class="btn btn--primary btn--sm footer__cta" href="#contact">ثبت سفارش</a>
     </div>
   </div>
-</section>
 
-<footer>
-  <div class="wrap">
-    <div class="f-grid">
-      <div class="f-brand">
-        <b>بافتینه</b>
-        <p>فروشگاه پوشاک بافت دست‌باف؛ شال، بلوز، مانتو، دستکش، جوراب، کیف و کفش. هر تکه با دست و با حوصله بافته می‌شود.</p>
-      </div>
-      <div class="f-col">
-        <h4>دسته‌بندی‌ها</h4>
-        <a href="#products">شال و روسری بافت</a>
-        <a href="#products">بلوز و پلیور بافت</a>
-        <a href="#products">مانتو بافت</a>
-        <a href="#products">دستکش</a>
-        <a href="#products">جوراب بافت</a>
-        <a href="#products">کیف و کفش بافت</a>
-      </div>
-      <div class="f-col">
-        <h4>دسترسی سریع</h4>
-        <a href="#cats">دسته‌بندی‌ها</a>
-        <a href="#products">محصولات</a>
-        <a href="#why">چرا بافتینه</a>
-        <a href="#contact">تماس و سفارش</a>
-      </div>
-      <div class="f-col">
-        <h4>راه‌های ارتباطی</h4>
-        <a href="tel:09192477435" dir="ltr">0919 247 7435</a>
-        <p>سفارش اختصاصی: ۲ تا ۵ روز کاری<br>ارسال به سراسر ایران</p>
-      </div>
-    </div>
-    <div class="f-bottom">
-      <span>© بافتینه | پوشاک بافت دست‌باف</span>
-      <span>نمونه‌کار طراحی سایت توسط <a href="https://digibenis.ir" target="_blank" rel="noopener">DigiBenis – digibenis.ir</a></span>
-    </div>
+  <div class="container footer__bottom">
+    <p>© <span id="year">۱۴۰۵</span> بافتینه | پوشاک بافت دست‌باف. همه حقوق محفوظ است.</p>
+    <p>طراحی و توسعه نمونه‌کار توسط <a href="https://digibenis.ir" target="_blank" rel="noopener">DigiBenis – digibenis.ir</a></p>
   </div>
 </footer>
+
+<!-- پنجره محصول -->
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" aria-hidden="true">
+  <div class="modal__dialog" role="document">
+    <button type="button" class="modal__close" data-close-modal aria-label="بستن پنجره"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    <div class="modal__media">
+      <img id="pmImg" src="assets/p-shawl.webp" alt="" width="520" height="520">
+    </div>
+    <div class="modal__body">
+      <span class="pcard__cat" id="pmCat"></span>
+      <h2 class="modal__title" id="pmTitle"></h2>
+      <div class="rating"><span class="stars" id="pmStars" style="--rating:5" role="img" aria-label="امتیاز ۵ از ۵"></span><span class="rating__num" id="pmRating"></span></div>
+      <p class="modal__desc" id="pmDesc"></p>
+      <div class="modal__price"><span class="price__now" id="pmPrice"></span><span class="price__old" id="pmOld" hidden></span></div>
+      <ul class="modal__meta">
+        <li><svg class="icon icon--xs" aria-hidden="true"><use href="#i-yarn"></use></svg>نخ پشمی و آکریلیک ضدخارش</li>
+        <li><svg class="icon icon--xs" aria-hidden="true"><use href="#i-ruler"></use></svg>سایزهای S تا XXL و سایز سفارشی</li>
+        <li><svg class="icon icon--xs" aria-hidden="true"><use href="#i-truck"></use></svg>ارسال به سراسر ایران</li>
+      </ul>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="pmAdd"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cart"></use></svg>افزودن به سبد خرید</button>
+        <a class="btn btn--whatsapp" id="pmWhatsapp" href="#" target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>سفارش در واتساپ</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مقاله -->
+<div class="modal modal--article" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="amTitle" aria-hidden="true">
+  <div class="modal__dialog modal__dialog--article" role="document">
+    <button type="button" class="modal__close" data-close-modal aria-label="بستن مقاله"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    <img class="modal__cover" id="amImg" src="assets/cat-shawl.webp" alt="" width="600" height="450">
+    <div class="modal__body modal__body--article">
+      <div class="bcard__meta" id="amMeta"></div>
+      <h2 class="modal__title" id="amTitle"></h2>
+      <div class="article-body" id="amBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- دکمه‌های شناور -->
+<a class="fab fab--whatsapp" href="https://wa.me/989192477435?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%A7%D9%81%D8%AA%DB%8C%D9%86%D9%87%D8%8C%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D8%B3%D9%88%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B4%D8%AA%D9%85." target="_blank" rel="noopener" aria-label="پیام در واتساپ به بافتینه">
+  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+  <span class="fab__label">مشاوره در واتساپ</span>
+</a>
+<button type="button" class="fab fab--top" id="toTop" aria-label="بازگشت به بالای صفحه" hidden>
+  <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
