@@ -276,14 +276,37 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 }
 .hero__content { animation: rise .8s var(--ease) both; }
 .hero__title {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
   font-size: clamp(32px, 4.3vw, 54px); font-weight: 800;
-  line-height: 1.55; color: var(--cocoa); letter-spacing: -.4px;
-  margin-bottom: 18px;
+  line-height: 1.35; color: var(--cocoa); letter-spacing: -.4px;
+  margin-bottom: 20px;
 }
-.hero__title span { color: var(--terra); position: relative; white-space: nowrap; }
-.hero__title span::after {
-  content: ""; position: absolute; inset-inline: 0; bottom: 6px; height: 10px;
-  background: rgba(217, 164, 65, .38); border-radius: 8px; z-index: -1;
+.hero__title-top {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: .44em; font-weight: 700; letter-spacing: 1px; line-height: 1.4;
+  color: var(--olive-2);
+}
+.hero__title-top::before {
+  content: ""; width: 38px; height: 3px; border-radius: 3px;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 6px, transparent 6px 10px);
+}
+.hero__title-big {
+  font-size: 1.34em; font-weight: 800; line-height: 1.18; letter-spacing: -1.2px;
+  color: var(--cocoa);
+}
+.hero__title-big em {
+  font-style: normal; color: var(--terra); position: relative;
+  white-space: nowrap; display: inline-block; padding-inline: 4px;
+}
+.hero__title-big em::after {
+  content: ""; position: absolute; inset-inline: 0; bottom: -4px; height: 16px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 16' preserveAspectRatio='none'%3E%3Cpath d='M3 11 C 40 3, 80 15, 118 8 S 172 4, 197 9' fill='none' stroke='%23d9a441' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  z-index: -1;
+}
+.hero__title-bottom {
+  font-size: .62em; font-weight: 700; line-height: 1.7; color: var(--muted);
+  padding-inline-start: 14px; border-inline-start: 3px solid rgba(184, 86, 47, .35);
+  margin-top: 6px;
 }
 .hero__text { max-width: 560px; color: var(--muted); font-size: 16.5px; line-height: 2.05; margin-bottom: 28px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
